@@ -2,8 +2,8 @@ apiVersion: v2
 name: codx
 description: CodX — per-user code-server workspaces on Kubernetes with OIDC auth and mTLS
 type: application
-version: 0.1.0
-appVersion: "0.1.0"
+version: 0.1.2
+appVersion: "0.3.0"
 home: https://github.com/captnbp/codx
 icon: ""
 keywords:
